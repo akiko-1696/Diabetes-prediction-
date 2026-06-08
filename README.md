@@ -7,6 +7,8 @@ Early identification of diabetes can help improve healthcare outcomes. This proj
 # Dataset
 - Pima Indians Diabetes Dataset
 - Features include glucose level, BMI, age, insulin, blood pressure, etc.
+
+**Source: Kaggle**
 # Approach
 - Data Cleaning
 - Exploratory Data Analysis
