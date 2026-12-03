@@ -1,0 +1,4 @@
+Model,Original AUC,Tuned AUC,Best Parameters,Improvement
+Logistic Regression,0.8433637873754153,0.8449944629014396,"{'model__C': 0.1, 'model__class_weight': 'balanced'}",0.001630675526024361
+Random Forest,0.8154083610188263,0.8386877076411959,"{'model__max_depth': 5, 'model__min_samples_leaf': 5, 'model__n_estimators': 200}",0.023279346622369634
+XGBoost,0.782296511627907,0.8343895348837209,"{'model__learning_rate': 0.1, 'model__max_depth': 2, 'model__n_estimators': 100, 'model__subsample': 0.8}",0.052093023255813886
